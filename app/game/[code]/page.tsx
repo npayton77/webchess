@@ -202,7 +202,7 @@ export default function GamePage() {
     <main className="min-h-screen pattern-bg flex flex-col items-center justify-center p-4 gap-6">
       {/* Header */}
       <div className="text-center animate-fade-in">
-        <h1 className="font-display text-3xl font-bold text-white mb-2">Chess Together</h1>
+        <h1 className="font-display text-3xl font-bold text-white mb-2">Leah Chess</h1>
         
         {/* Game Code */}
         <div className="flex items-center justify-center gap-2">

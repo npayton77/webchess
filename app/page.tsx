@@ -107,14 +107,12 @@ export default function Home() {
     <main className="min-h-screen pattern-bg flex items-center justify-center p-4">
       <div className="w-full max-w-lg">
         {/* Header */}
-        <div className="text-center mb-12 animate-fade-in">
-          <div className="inline-flex items-center gap-3 mb-4">
-            <span className="text-5xl">♔</span>
-            <h1 className="font-display text-5xl font-bold text-white tracking-tight">
-              Chess Together
-            </h1>
-            <span className="text-5xl">♚</span>
-          </div>
+        <div className="text-center mb-10 animate-fade-in">
+          <img 
+            src="/leah-chess.png" 
+            alt="Leah Chess" 
+            className="w-full max-w-md mx-auto rounded-xl shadow-2xl mb-6"
+          />
           <p className="text-wood-300 text-lg">
             Play chess with family & friends, anywhere
           </p>
@@ -217,7 +215,7 @@ export default function Home() {
 
         {/* Footer */}
         <p className="text-center text-wood-500 text-sm mt-8 animate-fade-in">
-          Made with ♥ for family game nights
+          Made with ♥ for Leah
         </p>
       </div>
     </main>
